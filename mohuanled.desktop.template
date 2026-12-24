@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=MohuanLED
+Icon=@PROJECT_DIR@/images/logo.png
+Comment=Control the MohuanLED BLE lighting
+Exec=@PROJECT_DIR@/venv/bin/python @PROJECT_DIR@/main.py
+Path=@PROJECT_DIR@
+Terminal=false
+Categories=Utility;
