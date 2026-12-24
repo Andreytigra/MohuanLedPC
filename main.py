@@ -251,7 +251,7 @@ class LedWindow(QMainWindow):
 
 def main():
     app = QApplication(sys.argv)
-    app.setWindowIcon(QIcon("/home/andrey/Projects/MohuanLedPC/images/logo.png"))
+    app.setWindowIcon(QIcon("./images/logo.png"))
     app.setDesktopFileName("mohuanled")
     app.setQuitOnLastWindowClosed(False)
     window = LedWindow()
